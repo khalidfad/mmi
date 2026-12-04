@@ -3,7 +3,7 @@ window.MMI_DATA={
 current:[
 {office:'Chairman',title:'Akparawa',name:'Otu Ekong Ubong Jackson',img:'assets/img/chairman-passport.jpg'},
 {office:'Vice Chairman',title:'Akparawa',name:'Emem Edem',img:'assets/img/of-4-passport.jpg'},
-{office:'Secretary',title:'Akparawa',name:'Efreso Ubong',img:'assets/img/of-5-passport.jpg'},
+{office:'Secretary',title:'Akparawa',name:'Ubong Efreso',img:'assets/img/of-5-passport.jpg'},
 {office:'Treasurer',title:'Akparawanwan',name:'Victoria Jackson',img:'assets/img/of-3-passport.jpg'},
 {office:'Assistant Secretary',title:'Akparawanwan',name:'Mfon Isaac',img:'assets/img/of-2-passport.jpg'},
 {office:'Financial Secretary',title:'Akparawa',name:'Kiere Udoh',img:'assets/img/of-1-passport.jpg'},
